@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="footer">
+<defs><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#0a3b5e"/><stop offset=".5" stop-color="#101847"/><stop offset="1" stop-color="#060912"/></linearGradient></defs>
+<path fill="url(#f)" opacity=".5"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 60 Q300 10 600 60 T1200 60 V120 H0Z;M0 50 Q300 100 600 50 T1200 50 V120 H0Z;M0 60 Q300 10 600 60 T1200 60 V120 H0Z"/></path>
+<path fill="url(#f)"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 80 Q300 40 600 80 T1200 80 V120 H0Z;M0 70 Q300 110 600 70 T1200 70 V120 H0Z;M0 80 Q300 40 600 80 T1200 80 V120 H0Z"/></path>
+<text x="600" y="100" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="15" fill="#cbd5e1">Built with curiosity · tested with care · documented honestly</text>
+</svg>
