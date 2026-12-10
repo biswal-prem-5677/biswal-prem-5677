@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 372" width="1200" height="372" role="img" aria-label="About Priyabrata Biswal">
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#0b1020"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="370" rx="16" fill="url(#w)" stroke="#334155" stroke-width="1.5"/>
+<path d="M1 17a16 16 0 0 1 16-16h1166a16 16 0 0 1 16 16v38H1z" fill="#1e293b"/>
+<circle cx="34" cy="28" r="7" fill="#ef4444"/>
+<circle cx="60" cy="28" r="7" fill="#f59e0b"/>
+<circle cx="86" cy="28" r="7" fill="#22c55e"/>
+<text x="600" y="34" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#94a3b8">prem@github: ~</text>
+<g opacity="0"><text x="40" y="92" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" fill="#22d3ee">$</text><text x="68" y="92" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" fill="#f1f5f9" font-weight="600">whoami</text><animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.01s" fill="freeze"/></g>
+<g opacity="0"><text x="68" y="121" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" fill="#cbd5e1">priyabrata_biswal   —   B.Tech CSE (AI &amp; ML)</text><animate attributeName="opacity" from="0" to="1" begin="1.3s" dur="0.4s" fill="freeze"/></g>
+<g opacity="0"><text x="40" y="148" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" fill="#22d3ee">$</text><text x="68" y="148" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" fill="#f1f5f9" font-weight="600">cat focus.txt</text><animate attributeName="opacity" from="0" to="1" begin="1.9s" dur="0.01s" fill="freeze"/></g>
+<g opacity="0"><text x="68" y="177" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" fill="#cbd5e1">→ explainable RAG &amp; GraphRAG systems with real guardrails</text><animate attributeName="opacity" from="0" to="1" begin="2.8s" dur="0.4s" fill="freeze"/></g>
+<g opacity="0"><text x="68" y="204" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" fill="#cbd5e1">→ computer vision that runs at the edge</text><animate attributeName="opacity" from="0" to="1" begin="3.3s" dur="0.4s" fill="freeze"/></g>
+<g opacity="0"><text x="68" y="231" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" fill="#cbd5e1">→ multilingual voice agents for Indian languages</text><animate attributeName="opacity" from="0" to="1" begin="3.8s" dur="0.4s" fill="freeze"/></g>
+<g opacity="0"><text x="68" y="258" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" fill="#cbd5e1">→ web3 escrow &amp; agentic workflows</text><animate attributeName="opacity" from="0" to="1" begin="4.4s" dur="0.4s" fill="freeze"/></g>
+<g opacity="0"><text x="40" y="285" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" fill="#22d3ee">$</text><text x="68" y="285" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" fill="#f1f5f9" font-weight="600">status</text><animate attributeName="opacity" from="0" to="1" begin="4.9s" dur="0.01s" fill="freeze"/></g>
+<g opacity="0"><text x="68" y="314" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" fill="#4ade80">● open to internships · freelance · open-source collaboration</text><animate attributeName="opacity" from="0" to="1" begin="5.8s" dur="0.4s" fill="freeze"/></g>
+<rect x="68" y="324" width="11" height="22" fill="#22d3ee"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
