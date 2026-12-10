@@ -1,110 +1,81 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/banner.svg" width="100%" alt="Priyabrata Biswal — AI and Cloud Developer"/>
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-biswal--prem--5677-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/biswal-prem-5677)
-![Status](https://img.shields.io/badge/Status-Open%20to%20work-22c55e?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-AI%20Systems%20%26%20Cloud-3b82f6?style=for-the-badge)
-![Degree](https://img.shields.io/badge/B.Tech-CSE%20(AI%20%26%20ML)-a855f7?style=for-the-badge)
+<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/banner.svg" width="100%" alt="Priyabrata Biswal: AI, data and decisions"/>
 
 </div>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-about.svg" width="100%" alt="About"/>
+<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-01.svg" width="100%" alt="Profile"/>
 
-<div align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/terminal.svg" width="100%" alt="About me"/></div>
+I build **intelligence systems**: software that takes messy, real-world data and returns decisions people can verify. Threat analysis, claim-fraud graphs, career fit, site safety, voice in Odia. The domains differ, but the habit is the same: the output has to be **explainable, tested, and honest about its limits.**
 
-<br/>
-
-I build AI systems that are **explainable, tested and honest about what they can and cannot do.** My repositories document their status plainly (production-grade, pre-alpha or specification only) because trustworthy engineering starts with being straight about the state of the work.
+> **Looking for:** AI engineer · data scientist · Gen AI · forward-deployed engineer · analyst roles, internships and freelance work.
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-stack.svg" width="100%" alt="Tech stack"/>
+<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-02.svg" width="100%" alt="How I work"/>
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/manifesto.svg" width="100%" alt="How I work"/>
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=py,ts,js,html,css,solidity&theme=dark" alt="skills"/>
+<br/><br/>
 
-**AI, ML & data**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv,numpy,pandas&theme=dark" alt="skills"/>
+<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-03.svg" width="100%" alt="Capabilities"/>
 
-**Backend & cloud**<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,neo4j,mongodb,firebase,docker&theme=dark" alt="skills"/>
+<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/capabilities.svg" width="100%" alt="Capabilities"/>
 
-**Frontend & web3**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,hardhat&theme=dark" alt="skills"/>
+<br/><br/>
 
-**Tooling**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" alt="skills"/>
+<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-04.svg" width="100%" alt="Case files"/>
 
-</div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-projects.svg" width="100%" alt="Featured projects"/>
+Each case follows the same shape: the problem, the approach, and an honest status label.
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/biswal-prem-5677/secure-graphrag-intelligence-system"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/card-secure-graphrag-intelligence-system.svg" width="100%" alt="secure-graphrag-intelligence-system"/></a></td>
-<td width="50%"><a href="https://github.com/biswal-prem-5677/VISIONX"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/card-VISIONX.svg" width="100%" alt="VISIONX"/></a></td>
+<td width="50%"><a href="https://github.com/biswal-prem-5677/secure-graphrag-intelligence-system"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-secure-graphrag-intelligence-system.svg" width="100%" alt="secure-graphrag-intelligence-system"/></a></td>
+<td width="50%"><a href="https://github.com/biswal-prem-5677/VISIONX"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-VISIONX.svg" width="100%" alt="VISIONX"/></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/biswal-prem-5677/Vani-VoiceAgent"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/card-Vani-VoiceAgent.svg" width="100%" alt="Vani-VoiceAgent"/></a></td>
-<td width="50%"><a href="https://github.com/biswal-prem-5677/NeuroSync"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/card-NeuroSync.svg" width="100%" alt="NeuroSync"/></a></td>
+<td width="50%"><a href="https://github.com/biswal-prem-5677/Vani-VoiceAgent"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-Vani-VoiceAgent.svg" width="100%" alt="Vani-VoiceAgent"/></a></td>
+<td width="50%"><a href="https://github.com/biswal-prem-5677/NeuroSync"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-NeuroSync.svg" width="100%" alt="NeuroSync"/></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/biswal-prem-5677/MyVidCraft.AI"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/card-MyVidCraft.AI.svg" width="100%" alt="MyVidCraft.AI"/></a></td>
-<td width="50%"><a href="https://github.com/biswal-prem-5677/freelancer-escrow-dapp"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/card-freelancer-escrow-dapp.svg" width="100%" alt="freelancer-escrow-dapp"/></a></td>
+<td width="50%"><a href="https://github.com/biswal-prem-5677/insurance-claim-intelligence-system"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-insurance-claim-intelligence-system.svg" width="100%" alt="insurance-claim-intelligence-system"/></a></td>
+<td width="50%"><a href="https://github.com/biswal-prem-5677/vision_site_intelligence"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-vision_site_intelligence.svg" width="100%" alt="vision_site_intelligence"/></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/biswal-prem-5677/Autonomous-Exam-Proctoring-Grading-Agent"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/card-Autonomous-Exam-Proctoring-Grading-Agent.svg" width="100%" alt="Autonomous-Exam-Proctoring-Grading-Agent"/></a></td>
-<td width="50%"><a href="https://github.com/biswal-prem-5677/Offline-Vision-RAG-Assistant"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/card-Offline-Vision-RAG-Assistant.svg" width="100%" alt="Offline-Vision-RAG-Assistant"/></a></td>
+<td width="50%"><a href="https://github.com/biswal-prem-5677/Autonomous-Exam-Proctoring-Grading-Agent"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-Autonomous-Exam-Proctoring-Grading-Agent.svg" width="100%" alt="Autonomous-Exam-Proctoring-Grading-Agent"/></a></td>
+<td width="50%"><a href="https://github.com/biswal-prem-5677/Offline-Vision-RAG-Assistant"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-Offline-Vision-RAG-Assistant.svg" width="100%" alt="Offline-Vision-RAG-Assistant"/></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/biswal-prem-5677/Smart-Career-Advisor"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/card-Smart-Career-Advisor.svg" width="100%" alt="Smart-Career-Advisor"/></a></td>
-<td width="50%"><a href="https://github.com/biswal-prem-5677/10xCoders-Platform"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/card-10xCoders-Platform.svg" width="100%" alt="10xCoders-Platform"/></a></td>
+<td width="50%"><a href="https://github.com/biswal-prem-5677/MyVidCraft.AI"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-MyVidCraft.AI.svg" width="100%" alt="MyVidCraft.AI"/></a></td>
+<td width="50%"><a href="https://github.com/biswal-prem-5677/Tiger-Eye"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-Tiger-Eye.svg" width="100%" alt="Tiger-Eye"/></a></td>
 </tr>
 </table>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-numbers.svg" width="100%" alt="By the numbers"/>
+<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-05.svg" width="100%" alt="Evidence"/>
 
-<div align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/stats.svg" width="100%" alt="Profile numbers"/></div>
+<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/evidence.svg" width="100%" alt="Evidence in numbers"/>
 
-<sub>Figures taken from my repositories' own READMEs and GitHub metadata.</sub>
+<sub>Figures come from my repositories' own READMEs and GitHub metadata.</sub>
 
-<br/>
+<br/><br/>
 
-<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-more.svg" width="100%" alt="More work"/>
+**Also built:** &nbsp;[Smart-Career-Advisor](https://github.com/biswal-prem-5677/Smart-Career-Advisor) · [exam-agent-v2](https://github.com/biswal-prem-5677/exam-agent-v2) · [AI-Context-Capsule-](https://github.com/biswal-prem-5677/AI-Context-Capsule-) · [Marketing-Agent-ADK-Demo](https://github.com/biswal-prem-5677/Marketing-Agent-ADK-Demo) · [google-adk-learning](https://github.com/biswal-prem-5677/google-adk-learning) · [weather-realtime](https://github.com/biswal-prem-5677/weather-realtime) · [10xCoders-Platform](https://github.com/biswal-prem-5677/10xCoders-Platform) · [freelancer-escrow-dapp](https://github.com/biswal-prem-5677/freelancer-escrow-dapp) · [Coding-Journey](https://github.com/biswal-prem-5677/Coding-Journey)
 
-| | Projects |
-| :-- | :-- |
-| 🤖 **AI agents** | [Marketing-Agent-ADK-Demo](https://github.com/biswal-prem-5677/Marketing-Agent-ADK-Demo) · [google-adk-learning](https://github.com/biswal-prem-5677/google-adk-learning) · [exam-agent](https://github.com/biswal-prem-5677/exam-agent) · [exam-agent-v2](https://github.com/biswal-prem-5677/exam-agent-v2) |
-| 👁️ **Vision & data** | [vision_site_intelligence](https://github.com/biswal-prem-5677/vision_site_intelligence) · [insurance-claim-intelligence-system](https://github.com/biswal-prem-5677/insurance-claim-intelligence-system) · [Tiger-Eye](https://github.com/biswal-prem-5677/Tiger-Eye) · [weather-realtime](https://github.com/biswal-prem-5677/weather-realtime) |
-| 🧩 **Tools** | [AI-Context-Capsule-](https://github.com/biswal-prem-5677/AI-Context-Capsule-): Chrome extension to move AI chats between ChatGPT, Claude and Gemini |
-| 📐 **Blueprints & specs** | [AgriGrow](https://github.com/biswal-prem-5677/AgriGrow) · [electricity-intelligence-platform](https://github.com/biswal-prem-5677/electricity-intelligence-platform) · [Offshoring](https://github.com/biswal-prem-5677/Offshoring) |
-| 🌐 **Websites & client work** | [Aurelia-oak-restaurant](https://github.com/biswal-prem-5677/Aurelia-oak-restaurant) · [hanami-house-spa-freelance](https://github.com/biswal-prem-5677/hanami-house-spa-freelance) · [RapidFIX](https://github.com/biswal-prem-5677/RapidFIX) |
-| 📚 **Learning** | [Coding-Journey](https://github.com/biswal-prem-5677/Coding-Journey): my DSA and AI/ML learning log |
+**Blueprints (specification only, labelled as such):** &nbsp;[AgriGrow](https://github.com/biswal-prem-5677/AgriGrow) · [electricity-intelligence-platform](https://github.com/biswal-prem-5677/electricity-intelligence-platform) · [Offshoring](https://github.com/biswal-prem-5677/Offshoring)
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-connect.svg" width="100%" alt="Let's connect"/>
+<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-06.svg" width="100%" alt="Contact"/>
 
-<div align="center">
+Hiring for a forward-deployed, AI or data role? I'd like to hear about the problem you're trying to solve.
 
-Looking for an **AI / cloud intern**, a **freelance builder** or an **open-source collaborator**? I'd love to hear from you.
-
-[![Follow on GitHub](https://img.shields.io/badge/Follow-@biswal--prem--5677-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/biswal-prem-5677)
-[![Browse repositories](https://img.shields.io/badge/Browse-All%20repositories-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/biswal-prem-5677?tab=repositories)
+[![Follow on GitHub](https://img.shields.io/badge/Follow-@biswal--prem--5677-0a0a0c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/biswal-prem-5677)
+[![All repositories](https://img.shields.io/badge/Browse-All%20repositories-f5a524?style=for-the-badge&logo=github&logoColor=black)](https://github.com/biswal-prem-5677?tab=repositories)
 
 <br/>
 
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/footer.svg" width="100%" alt=""/>
-
-</div>
