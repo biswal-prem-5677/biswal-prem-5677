@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 86" width="1200" height="86" role="img" aria-label="LET'S CONNECT">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#c084fc"/></linearGradient></defs>
+<text x="8" y="50" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" font-weight="700" fill="#f472b6" opacity=".85">06</text>
+<text x="62" y="52" font-family="'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="2" fill="url(#g)">LET'S CONNECT</text>
+<text x="64" y="76" font-family="'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="14" fill="#94a3b8">Open to internships, freelance and collaboration</text>
+<rect x="0" y="82" width="1200" height="2" fill="url(#g)" opacity=".25"/>
+<rect x="0" y="81" width="140" height="4" rx="2" fill="url(#g)"><animate attributeName="x" values="0;1060;0" dur="7s" repeatCount="indefinite"/></rect>
+</svg>
