@@ -44,12 +44,12 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 <td width="50%"><a href="https://github.com/biswal-prem-5677/insurance-claim-intelligence-system"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-insurance-claim-intelligence-system.svg" width="100%" alt="insurance-claim-intelligence-system"/></a></td>
 </tr>
 <tr>
+<td width="50%"><a href="https://github.com/biswal-prem-5677/vision_site_intelligence"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-vision_site_intelligence.svg" width="100%" alt="vision_site_intelligence"/></a></td>
 <td width="50%"><a href="https://github.com/biswal-prem-5677/VISIONX"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-VISIONX.svg" width="100%" alt="VISIONX"/></a></td>
-<td width="50%"><a href="https://github.com/biswal-prem-5677/MyVidCraft.AI"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-MyVidCraft.AI.svg" width="100%" alt="MyVidCraft.AI"/></a></td>
 </tr>
 <tr>
+<td width="50%"><a href="https://github.com/biswal-prem-5677/MyVidCraft.AI"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-MyVidCraft.AI.svg" width="100%" alt="MyVidCraft.AI"/></a></td>
 <td width="50%"><a href="https://github.com/biswal-prem-5677/NeuroSync"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-NeuroSync.svg" width="100%" alt="NeuroSync"/></a></td>
-<td width="50%"><a href="https://github.com/biswal-prem-5677/vision_site_intelligence"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-vision_site_intelligence.svg" width="100%" alt="vision_site_intelligence"/></a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/biswal-prem-5677/Offline-Vision-RAG-Assistant"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-Offline-Vision-RAG-Assistant.svg" width="100%" alt="Offline-Vision-RAG-Assistant"/></a></td>
