@@ -34,6 +34,8 @@ I build **intelligence systems**: software that takes messy, real-world data and
 
 Ranked by **completion**, most finished first. Every card shows its real maturity, plus whether the repo has tests, CI and a Docker setup.
 
+▶ **Live demo (runs in your browser):** [Claim Intelligence](https://biswal-prem-5677.github.io/insurance-claim-intelligence/)
+
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/biswal-prem-5677/secure-graphrag-intelligence-system"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/case-secure-graphrag-intelligence-system.svg" width="100%" alt="secure-graphrag-intelligence-system"/></a></td>
