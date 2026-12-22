@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/banner.svg" width="100%" alt="Priyabrata Biswal: AI, data and decisions"/>
 
@@ -10,9 +10,9 @@
 
 I build **intelligence systems**: software that takes messy, real-world data and returns decisions people can verify. Threat analysis, claim-fraud graphs, career fit, site safety, voice in Odia. The domains differ, but the habit is the same: the output has to be **explainable, tested, and honest about its limits.**
 
-> ≡ƒÄ» **Open to:** AI engineer ┬╖ data scientist ┬╖ Gen AI ┬╖ forward-deployed engineer ┬╖ analyst roles, internships and freelance work.
+> 🎯 **Open to:** AI engineer · data scientist · Gen AI · forward-deployed engineer · analyst roles, internships and freelance work.
 
-**Now building:** a durable action queue and object storage for VisionX ┬╖ the auth, web UI and deployment layer around the NeuroSync engine ┬╖ the remaining stages of the MyVidCraft pipeline.
+**Now building:** a durable action queue and object storage for VisionX · the auth, web UI and deployment layer around the NeuroSync engine · the remaining stages of the MyVidCraft pipeline.
 
 <br/>
 
@@ -34,7 +34,7 @@ I build **intelligence systems**: software that takes messy, real-world data and
 
 Ranked by **completion**, most finished first. Every card shows its real maturity, plus whether the repo has tests, CI and a Docker setup.
 
-Γû╢ **Live demo (runs in your browser):** [Claim Intelligence](https://biswal-prem-5677.github.io/insurance-claim-intelligence/)
+▶ **Live demo (runs in your browser):** [Claim Intelligence](https://biswal-prem-5677.github.io/insurance-claim-intelligence/)
 
 <table>
 <tr>
@@ -69,9 +69,9 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 
 <br/><br/>
 
-**Also built:** &nbsp;[freelancer-escrow-dapp](https://github.com/biswal-prem-5677/freelancer-escrow-dapp) ┬╖ [freelancer-escrow-contracts](https://github.com/biswal-prem-5677/freelancer-escrow-contracts) ┬╖ [Smart-Career-Advisor](https://github.com/biswal-prem-5677/Smart-Career-Advisor) ┬╖ [exam-agent-v2](https://github.com/biswal-prem-5677/exam-agent-v2) ┬╖ [AI-Context-Capsule-](https://github.com/biswal-prem-5677/AI-Context-Capsule-) ┬╖ [Marketing-Agent-ADK-Demo](https://github.com/biswal-prem-5677/Marketing-Agent-ADK-Demo) ┬╖ [google-adk-learning](https://github.com/biswal-prem-5677/google-adk-learning) ┬╖ [weather-realtime](https://github.com/biswal-prem-5677/weather-realtime) ┬╖ [10xCoders-Platform](https://github.com/biswal-prem-5677/10xCoders-Platform) ┬╖ [Coding-Journey](https://github.com/biswal-prem-5677/Coding-Journey)
+**Also built:** &nbsp;[freelancer-escrow-dapp](https://github.com/biswal-prem-5677/freelancer-escrow-dapp) · [freelancer-escrow-contracts](https://github.com/biswal-prem-5677/freelancer-escrow-contracts) · [Smart-Career-Advisor](https://github.com/biswal-prem-5677/Smart-Career-Advisor) · [exam-agent-v2](https://github.com/biswal-prem-5677/exam-agent-v2) · [AI-Context-Capsule-](https://github.com/biswal-prem-5677/AI-Context-Capsule-) · [Marketing-Agent-ADK-Demo](https://github.com/biswal-prem-5677/Marketing-Agent-ADK-Demo) · [google-adk-learning](https://github.com/biswal-prem-5677/google-adk-learning) · [weather-realtime](https://github.com/biswal-prem-5677/weather-realtime) · [10xCoders-Platform](https://github.com/biswal-prem-5677/10xCoders-Platform) · [Coding-Journey](https://github.com/biswal-prem-5677/Coding-Journey)
 
-**Blueprints (specification only, labelled as such):** &nbsp;[AgriGrow](https://github.com/biswal-prem-5677/AgriGrow) ┬╖ [electricity-intelligence-platform](https://github.com/biswal-prem-5677/electricity-intelligence-platform) ┬╖ [Offshoring](https://github.com/biswal-prem-5677/Offshoring)
+**Blueprints (specification only, labelled as such):** &nbsp;[AgriGrow](https://github.com/biswal-prem-5677/AgriGrow) · [electricity-intelligence-platform](https://github.com/biswal-prem-5677/electricity-intelligence-platform) · [Offshoring](https://github.com/biswal-prem-5677/Offshoring)
 
 <br/>
 
