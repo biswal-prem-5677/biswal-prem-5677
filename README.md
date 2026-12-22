@@ -6,8 +6,6 @@
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/banner.svg" width="100%" alt="Prem Biswal — AI engineering, research and open source"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-biswal--prem--5677-181717?style=for-the-badge&logo=github)](https://github.com/biswal-prem-5677)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prem%20Biswal-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
-[![Research](https://img.shields.io/badge/Research-AI%20%26%20ML-8A2BE2?style=for-the-badge&logo=googlescholar)](https://scholar.google.com/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:priyabratabiswal567@gmail.com)
 
 </div>
@@ -28,7 +26,7 @@
 
 ## 👋 About
 
-I'm **Prem Biswal**, a Computer Science undergraduate specialising in Artificial Intelligence and Machine Learning.
+I'm **Priyabrata Biswal**, a Computer Science undergraduate specialising in Artificial Intelligence and Machine Learning.
 
 My work sits at the intersection of **applied AI, trustworthy evaluation, and real-world systems**. I enjoy taking a problem from its assumptions and data all the way to a working, tested implementation — including the uncomfortable parts: failure modes, calibration, privacy boundaries, and limitations.
 
@@ -201,7 +199,7 @@ I am interested in research and engineering questions where model quality is mor
 - How can multimodal and voice agents expose uncertainty, evidence and safe handoff paths?
 - How do we detect leakage, shortcut learning, dataset artifacts and misleading evaluation results?
 
-**Research experience:** Co-author of an accepted IEEE paper on target leakage in clinical machine learning. My goal is to continue building reproducible, evidence-led applied research.
+**Research direction:** I am interested in reproducible applied research, model evaluation, leakage analysis, and reliable multilingual and multimodal systems.
 
 ---
 
