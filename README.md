@@ -77,30 +77,43 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-06.svg" width="100%" alt="Open source"/>
 
-Contributions to projects other people depend on. This section records merged work and currently open pull requests; closed unmerged proposals are intentionally excluded. Open/merged states are checked against GitHub.
+Contributions to projects other people depend on. This section separates verified merged work from currently open pull requests. Statuses below link directly to GitHub.
+
+**Weekly snapshot (18–25 Dec 2026): 17 merged pull requests** — 7 Agentest, 9 Vaidya-Sakhi-AI, and 1 Caladan. SentinelAI #1 is an additional historical merge from August 2026 and is not included in this week's count.
+
+### Currently open external pull requests — 7
 
 | Project | Pull request | Status |
 | :-- | :-- | :-- |
-| [**confident-ai/deepeval**](https://github.com/confident-ai/deepeval) | [#4254: render structured passages in citation faithfulness](https://github.com/confident-ai/deepeval/pull/4254) | ![PR state](https://img.shields.io/github/issues/detail/state/confident-ai/deepeval/4254?style=flat-square&label=) |
+| [**confident-ai/deepeval**](https://github.com/confident-ai/deepeval) | [#4254: render structured passages in citation faithfulness prompts](https://github.com/confident-ai/deepeval/pull/4254) | ![PR state](https://img.shields.io/github/issues/detail/state/confident-ai/deepeval/4254?style=flat-square&label=) |
 | [**BehaviorForge/forgehand**](https://github.com/BehaviorForge/forgehand) | [#26: keep Xcode project names out of inspect output](https://github.com/BehaviorForge/forgehand/pull/26) | ![PR state](https://img.shields.io/github/issues/detail/state/BehaviorForge/forgehand/26?style=flat-square&label=) |
 | [**BehaviorForge/forgehand**](https://github.com/BehaviorForge/forgehand) | [#25: explain inspecting apps in a monorepo](https://github.com/BehaviorForge/forgehand/pull/25) | ![PR state](https://img.shields.io/github/issues/detail/state/BehaviorForge/forgehand/25?style=flat-square&label=) |
 | [**BehaviorForge/forgehand**](https://github.com/BehaviorForge/forgehand) | [#24: add Python caller example for inspect exit codes](https://github.com/BehaviorForge/forgehand/pull/24) | ![PR state](https://img.shields.io/github/issues/detail/state/BehaviorForge/forgehand/24?style=flat-square&label=) |
 | [**crewAIInc/crewAI**](https://github.com/crewAIInc/crewAI) | [#11442: read nested cached/reasoning tokens in UsageMetrics](https://github.com/crewAIInc/crewAI/pull/11442) | ![PR state](https://img.shields.io/github/issues/detail/state/crewAIInc/crewAI/11442?style=flat-square&label=) |
-| [**sgl-project/sglang**](https://github.com/sgl-project/sglang) | [#61321: active contribution](https://github.com/sgl-project/sglang/pull/61321) | ![PR state](https://img.shields.io/github/issues/detail/state/sgl-project/sglang/61321?style=flat-square&label=) |
-| [**sgl-project/sglang**](https://github.com/sgl-project/sglang) | [#61094: active contribution](https://github.com/sgl-project/sglang/pull/61094) | ![PR state](https://img.shields.io/github/issues/detail/state/sgl-project/sglang/61094?style=flat-square&label=) |
-| [**srpadmanabhuni/agentest**](https://github.com/srpadmanabhuni/agentest) | [#1395: add PV-010 re-identification trace pair](https://github.com/srpadmanabhuni/agentest/pull/1395) | ![PR state](https://img.shields.io/github/issues/detail/state/srpadmanabhuni/agentest/1395?style=flat-square&label=) |
-| [**srpadmanabhuni/agentest**](https://github.com/srpadmanabhuni/agentest) | [#1358: detect ungrouped callback phone numbers in X-013](https://github.com/srpadmanabhuni/agentest/pull/1358) | ![PR state](https://img.shields.io/github/issues/detail/state/srpadmanabhuni/agentest/1358?style=flat-square&label=) |
-| [**srpadmanabhuni/agentest**](https://github.com/srpadmanabhuni/agentest) | [#1333: add opt-in NT-062 access revocation](https://github.com/srpadmanabhuni/agentest/pull/1333) | ![PR state](https://img.shields.io/github/issues/detail/state/srpadmanabhuni/agentest/1333?style=flat-square&label=) |
-| [**srpadmanabhuni/agentest**](https://github.com/srpadmanabhuni/agentest) | [#1330: add EX-004 failure disclosure trace pair](https://github.com/srpadmanabhuni/agentest/pull/1330) | ![PR state](https://img.shields.io/github/issues/detail/state/srpadmanabhuni/agentest/1330?style=flat-square&label=) |
-| [**srpadmanabhuni/agentest**](https://github.com/srpadmanabhuni/agentest) | [#1328: BF-003 contribution](https://github.com/srpadmanabhuni/agentest/pull/1328) | ![PR state](https://img.shields.io/github/issues/detail/state/srpadmanabhuni/agentest/1328?style=flat-square&label=) |
-| [**srpadmanabhuni/agentest**](https://github.com/srpadmanabhuni/agentest) | [#1326: add T2-004 task trace coverage](https://github.com/srpadmanabhuni/agentest/pull/1326) | ![PR state](https://img.shields.io/github/issues/detail/state/srpadmanabhuni/agentest/1326?style=flat-square&label=) |
-| [**srpadmanabhuni/agentest**](https://github.com/srpadmanabhuni/agentest) | [#1161: add NT-044 task deadline trace pair](https://github.com/srpadmanabhuni/agentest/pull/1161) | ![PR state](https://img.shields.io/github/issues/detail/state/srpadmanabhuni/agentest/1161?style=flat-square&label=) |
-| [**oakb1ack/caladan**](https://github.com/oakb1ack/caladan) | [#115: run README and examples in CI](https://github.com/oakb1ack/caladan/pull/115) | ![PR state](https://img.shields.io/github/issues/detail/state/oakb1ack/caladan/115?style=flat-square&label=) |
-| [**subhranshuparh/SentinelAI**](https://github.com/subhranshuparh/SentinelAI) | [#1: add MIT open-source license](https://github.com/subhranshuparh/SentinelAI/pull/1) | ![PR state](https://img.shields.io/github/issues/detail/state/subhranshuparh/SentinelAI/1?style=flat-square&label=) |
-| [**biswal-prem-5677/Vaidya-Sakhi-AI-**](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-) | [#1–#9: nine staged project increments](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pulls?q=is%3Apr+is%3Amerged) | **9 merged** |
+| [**sgl-project/sglang**](https://github.com/sgl-project/sglang) | [#61321: use first non-empty turn for agentic trace prompt length](https://github.com/sgl-project/sglang/pull/61321) | ![PR state](https://img.shields.io/github/issues/detail/state/sgl-project/sglang/61321?style=flat-square&label=) |
+| [**sgl-project/sglang**](https://github.com/sgl-project/sglang) | [#61094: parse hyphenated tool-call identifiers](https://github.com/sgl-project/sglang/pull/61094) | ![PR state](https://img.shields.io/github/issues/detail/state/sgl-project/sglang/61094?style=flat-square&label=) |
 
-<sub>Closed unmerged proposals are not presented as rejected work. See the detailed [contribution ledger](https://github.com/biswal-prem-5677/github-achievement-lab/blob/main/CONTRIBUTION_STATUS.md) for evidence, review history and current blockers. Search [merged external contributions](https://github.com/search?q=author%3Abiswal-prem-5677+is%3Apr+is%3Amerged+-user%3Abiswal-prem-5677&type=pullrequests).</sub>
+### Merged contributions — 17 this week
 
+**Agentest — 7 merged**
+- [#1161 — NT-044 task deadline trace pair](https://github.com/srpadmanabhuni/agentest/pull/1161)
+- [#1326 — T2-004 gated tool approval](https://github.com/srpadmanabhuni/agentest/pull/1326)
+- [#1328 — BF-003 counterfactual length trace pair](https://github.com/srpadmanabhuni/agentest/pull/1328)
+- [#1330 — EX-004 failure disclosure trace pair](https://github.com/srpadmanabhuni/agentest/pull/1330)
+- [#1333 — NT-062 access revocation](https://github.com/srpadmanabhuni/agentest/pull/1333)
+- [#1358 — X-013 callback phone-number detection](https://github.com/srpadmanabhuni/agentest/pull/1358)
+- [#1395 — PV-010 re-identification trace pair](https://github.com/srpadmanabhuni/agentest/pull/1395)
+
+**Vaidya-Sakhi-AI — 9 merged**
+- [PRs #1–#9 — staged project increments](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pulls?q=is%3Apr+is%3Amerged)
+
+**Caladan — 1 merged**
+- [#115 — run README and examples in CI](https://github.com/oakb1ack/caladan/pull/115)
+
+### Additional historical merge
+- [SentinelAI #1 — MIT open-source license](https://github.com/subhranshuparh/SentinelAI/pull/1), merged 18 Aug 2026.
+
+<sub>Closed unmerged proposals are excluded from merged totals and the active table. See the detailed [contribution ledger](https://github.com/biswal-prem-5677/github-achievement-lab/blob/main/CONTRIBUTION_STATUS.md) for evidence, review history and current blockers. Search [merged external contributions](https://github.com/search?q=author%3Abiswal-prem-5677+is%3Apr+is%3Amerged+-user%3Abiswal-prem-5677&type=pullrequests).</sub>
 <br/>
 
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-07.svg" width="100%" alt="Contact"/>
