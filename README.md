@@ -79,7 +79,7 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 
 Contributions to projects other people depend on. This section distinguishes verified merges, open pull requests authored by me, and closed-unmerged proposals. Each status links to its GitHub record.
 
-**All-time audited history: 19 merged pull requests** across six repositories. **Weekly snapshot (18–25 Dec 2026): 16 merged pull requests** — 6 Agentest, 9 Vaidya-Sakhi-AI, and 1 Caladan.
+**All-time audited history: 19 merged pull requests** across six repositories. **Recent contribution batch: 16 merged pull requests** — 6 Agentest, 9 Vaidya-Sakhi-AI, and 1 Caladan.
 
 ### Currently open external pull requests authored by me — 6
 
@@ -114,10 +114,10 @@ Contributions to projects other people depend on. This section distinguishes ver
 - [#9 — documentation overhaul and repository polish](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/9)
 
 **External projects — 4 merged**
-- [Caladan #115 — run README and all examples in CI](https://github.com/oakb1ack/caladan/pull/115) — 22 Dec 2026.
-- [Offshoring #1 — pin line endings and track local Claude settings](https://github.com/biswal-prem-5677/Offshoring/pull/1) — 22 Aug 2026.
-- [SentinelAI #1 — add MIT open-source license](https://github.com/subhranshuparh/SentinelAI/pull/1) — 18 Aug 2026.
-- [Coding-Journey #1 — AI-first learning architecture restructure](https://github.com/biswal-prem-5677/Coding-Journey/pull/1) — 18 Jan 2026.
+- [Caladan #115 — run README and all examples in CI](https://github.com/oakb1ack/caladan/pull/115).
+- [Offshoring #1 — pin line endings and track local Claude settings](https://github.com/biswal-prem-5677/Offshoring/pull/1).
+- [SentinelAI #1 — add MIT open-source license](https://github.com/subhranshuparh/SentinelAI/pull/1).
+- [Coding-Journey #1 — AI-first learning architecture restructure](https://github.com/biswal-prem-5677/Coding-Journey/pull/1).
 
 ### Closed without merging — excluded from merged totals
 - [Hugging Face Transformers #52320](https://github.com/huggingface/transformers/pull/52320)
