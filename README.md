@@ -77,11 +77,11 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-06.svg" width="100%" alt="Open source"/>
 
-Contributions to projects other people depend on. This section separates verified merged work from currently open pull requests. Statuses below link directly to GitHub.
+Contributions to projects other people depend on. This section distinguishes verified merges, open pull requests authored by me, and closed-unmerged proposals. Each status links to its GitHub record.
 
-**Weekly snapshot (18–25 Dec 2026): 17 merged pull requests** — 7 Agentest, 9 Vaidya-Sakhi-AI, and 1 Caladan. SentinelAI #1 is an additional historical merge from August 2026 and is not included in this week's count.
+**All-time audited history: 19 merged pull requests** across six repositories. **Weekly snapshot (18–25 Dec 2026): 16 merged pull requests** — 6 Agentest, 9 Vaidya-Sakhi-AI, and 1 Caladan.
 
-### Currently open external pull requests — 7
+### Currently open external pull requests authored by me — 6
 
 | Project | Pull request | Status |
 | :-- | :-- | :-- |
@@ -89,31 +89,45 @@ Contributions to projects other people depend on. This section separates verifie
 | [**BehaviorForge/forgehand**](https://github.com/BehaviorForge/forgehand) | [#26: keep Xcode project names out of inspect output](https://github.com/BehaviorForge/forgehand/pull/26) | ![PR state](https://img.shields.io/github/issues/detail/state/BehaviorForge/forgehand/26?style=flat-square&label=) |
 | [**BehaviorForge/forgehand**](https://github.com/BehaviorForge/forgehand) | [#25: explain inspecting apps in a monorepo](https://github.com/BehaviorForge/forgehand/pull/25) | ![PR state](https://img.shields.io/github/issues/detail/state/BehaviorForge/forgehand/25?style=flat-square&label=) |
 | [**BehaviorForge/forgehand**](https://github.com/BehaviorForge/forgehand) | [#24: add Python caller example for inspect exit codes](https://github.com/BehaviorForge/forgehand/pull/24) | ![PR state](https://img.shields.io/github/issues/detail/state/BehaviorForge/forgehand/24?style=flat-square&label=) |
-| [**crewAIInc/crewAI**](https://github.com/crewAIInc/crewAI) | [#11442: read nested cached/reasoning tokens in UsageMetrics](https://github.com/crewAIInc/crewAI/pull/11442) | ![PR state](https://img.shields.io/github/issues/detail/state/crewAIInc/crewAI/11442?style=flat-square&label=) |
 | [**sgl-project/sglang**](https://github.com/sgl-project/sglang) | [#61321: use first non-empty turn for agentic trace prompt length](https://github.com/sgl-project/sglang/pull/61321) | ![PR state](https://img.shields.io/github/issues/detail/state/sgl-project/sglang/61321?style=flat-square&label=) |
 | [**sgl-project/sglang**](https://github.com/sgl-project/sglang) | [#61094: parse hyphenated tool-call identifiers](https://github.com/sgl-project/sglang/pull/61094) | ![PR state](https://img.shields.io/github/issues/detail/state/sgl-project/sglang/61094?style=flat-square&label=) |
 
-### Merged contributions — 17 this week
+### Merged contributions — 19 verified
 
-**Agentest — 7 merged**
+**Agentest — 6 merged**
 - [#1161 — NT-044 task deadline trace pair](https://github.com/srpadmanabhuni/agentest/pull/1161)
 - [#1326 — T2-004 gated tool approval](https://github.com/srpadmanabhuni/agentest/pull/1326)
 - [#1328 — BF-003 counterfactual length trace pair](https://github.com/srpadmanabhuni/agentest/pull/1328)
 - [#1330 — EX-004 failure disclosure trace pair](https://github.com/srpadmanabhuni/agentest/pull/1330)
-- [#1333 — NT-062 access revocation](https://github.com/srpadmanabhuni/agentest/pull/1333)
 - [#1358 — X-013 callback phone-number detection](https://github.com/srpadmanabhuni/agentest/pull/1358)
 - [#1395 — PV-010 re-identification trace pair](https://github.com/srpadmanabhuni/agentest/pull/1395)
 
 **Vaidya-Sakhi-AI — 9 merged**
-- [PRs #1–#9 — staged project increments](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pulls?q=is%3Apr+is%3Amerged)
+- [#1 — foundation: sources, evidence, prompts, workflows and tools](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/1)
+- [#2 — India-specific verified sources](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/2)
+- [#3 — dengue evidence and pilot specification](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/3)
+- [#4 — assistant prompt, tool contracts and safety evaluation](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/4)
+- [#5 — regulatory roadmap and hazard log](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/5)
+- [#6 — runtime server and emergency layer](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/6)
+- [#7 — one-command staging demo](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/7)
+- [#8 — knowledge base, pilot dataset and live evaluation](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/8)
+- [#9 — documentation overhaul and repository polish](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/9)
 
-**Caladan — 1 merged**
-- [#115 — run README and examples in CI](https://github.com/oakb1ack/caladan/pull/115)
+**External projects — 4 merged**
+- [Caladan #115 — run README and all examples in CI](https://github.com/oakb1ack/caladan/pull/115) — 22 Dec 2026.
+- [Offshoring #1 — pin line endings and track local Claude settings](https://github.com/biswal-prem-5677/Offshoring/pull/1) — 22 Aug 2026.
+- [SentinelAI #1 — add MIT open-source license](https://github.com/subhranshuparh/SentinelAI/pull/1) — 18 Aug 2026.
+- [Coding-Journey #1 — AI-first learning architecture restructure](https://github.com/biswal-prem-5677/Coding-Journey/pull/1) — 18 Jan 2026.
 
-### Additional historical merge
-- [SentinelAI #1 — MIT open-source license](https://github.com/subhranshuparh/SentinelAI/pull/1), merged 18 Aug 2026.
+### Closed without merging — excluded from merged totals
+- [Hugging Face Transformers #52320](https://github.com/huggingface/transformers/pull/52320)
+- [LangChain #42601](https://github.com/langchain-ai/langchain/pull/42601)
+- [Google ADK #8847](https://github.com/google/adk-python/pull/8847)
+- [Pipecat #7605](https://github.com/pipecat-ai/pipecat/pull/7605)
+- [TokenScope #98](https://github.com/bdaly3412/tokenscope/pull/98)
+- [Agent Bridge #1](https://github.com/biswal-prem-5677/agent-bridge/pull/1)
 
-<sub>Closed unmerged proposals are excluded from merged totals and the active table. See the detailed [contribution ledger](https://github.com/biswal-prem-5677/github-achievement-lab/blob/main/CONTRIBUTION_STATUS.md) for evidence, review history and current blockers. Search [merged external contributions](https://github.com/search?q=author%3Abiswal-prem-5677+is%3Apr+is%3Amerged+-user%3Abiswal-prem-5677&type=pullrequests).</sub>
+<sub>Ownership is checked against the PR author field; for example, Agentest #1333 was merged but authored by another contributor, so it is not counted as my work. CrewAI #11442 is also another contributor's PR and is not listed as mine. Own-repository open work is tracked separately. See the detailed [contribution ledger](https://github.com/biswal-prem-5677/github-achievement-lab/blob/main/CONTRIBUTION_STATUS.md) for audit details. [Search my merged PRs on GitHub](https://github.com/search?q=author%3Abiswal-prem-5677+is%3Apr+is%3Amerged&type=pullrequests).</sub>
 <br/>
 
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-07.svg" width="100%" alt="Contact"/>
