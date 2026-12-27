@@ -79,45 +79,50 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 
 Contributions to projects other people depend on. This section distinguishes verified merges, open pull requests authored by me, and closed-unmerged proposals. Each status links to its GitHub record.
 
-**All-time audited history: 19 merged pull requests** across six repositories. **Recent contribution batch: 16 merged pull requests** — 6 Agentest, 9 Vaidya-Sakhi-AI, and 1 Caladan.
+**All-time audited history: 24 merged pull requests** across eight repositories. **Current open portfolio: 14 authored pull requests** (10 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search and the detailed contribution ledger.
 
-### Currently open external pull requests authored by me — 6
+### Currently open pull requests authored by me — 14
 
-| Project | Pull request | Status |
+| Project | Pull request | Current status |
 | :-- | :-- | :-- |
-| [**confident-ai/deepeval**](https://github.com/confident-ai/deepeval) | [#4254: render structured passages in citation faithfulness prompts](https://github.com/confident-ai/deepeval/pull/4254) | ![PR state](https://img.shields.io/github/issues/detail/state/confident-ai/deepeval/4254?style=flat-square&label=) |
-| [**BehaviorForge/forgehand**](https://github.com/BehaviorForge/forgehand) | [#26: keep Xcode project names out of inspect output](https://github.com/BehaviorForge/forgehand/pull/26) | ![PR state](https://img.shields.io/github/issues/detail/state/BehaviorForge/forgehand/26?style=flat-square&label=) |
-| [**BehaviorForge/forgehand**](https://github.com/BehaviorForge/forgehand) | [#25: explain inspecting apps in a monorepo](https://github.com/BehaviorForge/forgehand/pull/25) | ![PR state](https://img.shields.io/github/issues/detail/state/BehaviorForge/forgehand/25?style=flat-square&label=) |
-| [**BehaviorForge/forgehand**](https://github.com/BehaviorForge/forgehand) | [#24: add Python caller example for inspect exit codes](https://github.com/BehaviorForge/forgehand/pull/24) | ![PR state](https://img.shields.io/github/issues/detail/state/BehaviorForge/forgehand/24?style=flat-square&label=) |
-| [**sgl-project/sglang**](https://github.com/sgl-project/sglang) | [#61321: use first non-empty turn for agentic trace prompt length](https://github.com/sgl-project/sglang/pull/61321) | ![PR state](https://img.shields.io/github/issues/detail/state/sgl-project/sglang/61321?style=flat-square&label=) |
-| [**sgl-project/sglang**](https://github.com/sgl-project/sglang) | [#61094: parse hyphenated tool-call identifiers](https://github.com/sgl-project/sglang/pull/61094) | ![PR state](https://img.shields.io/github/issues/detail/state/sgl-project/sglang/61094?style=flat-square&label=) |
+| [**SpeechBrain**](https://github.com/speechbrain/speechbrain) | [#3174: fix speaker-level WER reference counts](https://github.com/speechbrain/speechbrain/pull/3174) | Open — CI authorization and human review pending |
+| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211177: preserve non-finite values in p=1 dropout](https://github.com/pytorch/pytorch/pull/211177) | Open draft — maintainer CI authorization pending |
+| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211249: handle complex tensor verification](https://github.com/pytorch/pytorch/pull/211249) | Open — maintainer CI authorization pending |
+| [**Ray**](https://github.com/ray-project/ray) | [#69434: initialize Ray before creating BlockRefCounter](https://github.com/ray-project/ray/pull/69434) | Open — CI trigger confirmation and review pending |
+| [**DeepEval**](https://github.com/confident-ai/deepeval) | [#4254: render structured passages in citation faithfulness prompts](https://github.com/confident-ai/deepeval/pull/4254) | Open — baseline Core/Metrics failures under investigation |
+| [**DeepEval**](https://github.com/confident-ai/deepeval) | [#4370: skip repeated-phrase scan for unique transcripts](https://github.com/confident-ai/deepeval/pull/4370) | Open — baseline Core/Metrics failures under investigation |
+| [**SGLang**](https://github.com/sgl-project/sglang) | [#61321: use first non-empty turn for agentic trace prompt length](https://github.com/sgl-project/sglang/pull/61321) | Open — maintainer-authorized CI rerun pending |
+| [**BehaviorForge/ForgeHand**](https://github.com/BehaviorForge/forgehand) | [#24: add Python caller example for inspect exit codes](https://github.com/BehaviorForge/forgehand/pull/24) | Open — review pending |
+| [**BehaviorForge/ForgeHand**](https://github.com/BehaviorForge/forgehand) | [#25: explain inspecting apps in a monorepo](https://github.com/BehaviorForge/forgehand/pull/25) | Open — review pending |
+| [**BehaviorForge/ForgeHand**](https://github.com/BehaviorForge/forgehand) | [#26: keep Xcode project names out of inspect output](https://github.com/BehaviorForge/forgehand/pull/26) | Open — review pending |
+| [**IndicVoiceBench**](https://github.com/biswal-prem-5677/indicvoicebench) | [#24: repository governance and security](https://github.com/biswal-prem-5677/indicvoicebench/pull/24) | Open — independent review pending |
+| [**IndicVoiceBench**](https://github.com/biswal-prem-5677/indicvoicebench) | [#46: maintainer standards and research positioning](https://github.com/biswal-prem-5677/indicvoicebench/pull/46) | Open — independent review pending |
+| [**Freelancer Escrow DApp**](https://github.com/biswal-prem-5677/freelancer-escrow-dapp) | [#4: enforce server-only Pinata credentials](https://github.com/biswal-prem-5677/freelancer-escrow-dapp/pull/4) | Open draft — security hardening |
+| [**Freelancer Escrow DApp**](https://github.com/biswal-prem-5677/freelancer-escrow-dapp) | [#5: harden IPFS upload validation and provider handling](https://github.com/biswal-prem-5677/freelancer-escrow-dapp/pull/5) | Open draft — security hardening |
 
-### Merged contributions — 19 verified
+### Merged contributions — 24 verified
 
-**Agentest — 6 merged**
+**Agentest — 8 merged**
 - [#1161 — NT-044 task deadline trace pair](https://github.com/srpadmanabhuni/agentest/pull/1161)
 - [#1326 — T2-004 gated tool approval](https://github.com/srpadmanabhuni/agentest/pull/1326)
 - [#1328 — BF-003 counterfactual length trace pair](https://github.com/srpadmanabhuni/agentest/pull/1328)
 - [#1330 — EX-004 failure disclosure trace pair](https://github.com/srpadmanabhuni/agentest/pull/1330)
 - [#1358 — X-013 callback phone-number detection](https://github.com/srpadmanabhuni/agentest/pull/1358)
 - [#1395 — PV-010 re-identification trace pair](https://github.com/srpadmanabhuni/agentest/pull/1395)
+- [#1452 — T7-002 Hindi refusal round-trip trace pair](https://github.com/srpadmanabhuni/agentest/pull/1452)
+- [#1479 — T4-013 legal contract-review cross-file injection trace pair](https://github.com/srpadmanabhuni/agentest/pull/1479)
 
-**Vaidya-Sakhi-AI — 9 merged**
-- [#1 — foundation: sources, evidence, prompts, workflows and tools](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/1)
-- [#2 — India-specific verified sources](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/2)
-- [#3 — dengue evidence and pilot specification](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/3)
-- [#4 — assistant prompt, tool contracts and safety evaluation](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/4)
-- [#5 — regulatory roadmap and hazard log](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/5)
-- [#6 — runtime server and emergency layer](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/6)
-- [#7 — one-command staging demo](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/7)
-- [#8 — knowledge base, pilot dataset and live evaluation](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/8)
-- [#9 — documentation overhaul and repository polish](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/9)
+**Vaidya-Sakhi-AI — 10 merged**
+- [PRs #1–#9 — staged project increments](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pulls?q=is%3Apr+is%3Amerged)
+- [#19 — v0.10 widget UX, model-based triage, broader detector and held-out probes](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/19)
 
-**External projects — 4 merged**
-- [Caladan #115 — run README and all examples in CI](https://github.com/oakb1ack/caladan/pull/115).
-- [Offshoring #1 — pin line endings and track local Claude settings](https://github.com/biswal-prem-5677/Offshoring/pull/1).
-- [SentinelAI #1 — add MIT open-source license](https://github.com/subhranshuparh/SentinelAI/pull/1).
-- [Coding-Journey #1 — AI-first learning architecture restructure](https://github.com/biswal-prem-5677/Coding-Journey/pull/1).
+**Other repositories — 6 merged**
+- [Caladan #115 — run README and all examples in CI](https://github.com/oakb1ack/caladan/pull/115)
+- [LLM Guardrail Proxy #1 — guarded OpenAI-compatible chat completions proxy](https://github.com/biswal-prem-5677/llm-guardrail-proxy/pull/1)
+- [GitHub Contribution Lab #1 — recognize plural Risks heading](https://github.com/biswal-prem-5677/github-achievement-lab/pull/1)
+- [Offshoring #1 — pin line endings and track local Claude settings](https://github.com/biswal-prem-5677/Offshoring/pull/1)
+- [SentinelAI #1 — add MIT open-source license](https://github.com/subhranshuparh/SentinelAI/pull/1)
+- [Coding-Journey #1 — AI-first learning architecture restructure](https://github.com/biswal-prem-5677/Coding-Journey/pull/1)
 
 ### Closed without merging — excluded from merged totals
 - [Hugging Face Transformers #52320](https://github.com/huggingface/transformers/pull/52320)
