@@ -49,8 +49,8 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 <br/>
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-06.svg" width="100%" alt="Open source"/>
 Contributions to projects other people depend on. This section distinguishes verified merges, open pull requests authored by me, and closed-unmerged proposals. Each status links to its GitHub record.
-**All-time audited history: 28 merged pull requests** across eight repositories. **Current open portfolio: 17 authored pull requests** (13 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search and the detailed contribution ledger.
-### Currently open pull requests authored by me — 17
+**All-time audited history: 28 merged pull requests** across eight repositories. **Current open portfolio: 16 authored pull requests** (12 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search and the detailed contribution ledger.
+### Currently open pull requests authored by me — 16
 | Project | Pull request | Current status |
 | :-- | :-- | :-- |
 | [**SpeechBrain**](https://github.com/speechbrain/speechbrain) | [#3174: fix speaker-level WER reference counts](https://github.com/speechbrain/speechbrain/pull/3174) | Open — CI authorization and human review pending |
