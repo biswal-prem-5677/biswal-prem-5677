@@ -87,7 +87,10 @@ Contributions to projects other people depend on. This section distinguishes ver
 | :-- | :-- | :-- |
 | [**SpeechBrain**](https://github.com/speechbrain/speechbrain) | [#3174: fix speaker-level WER reference counts](https://github.com/speechbrain/speechbrain/pull/3174) | Open — CI authorization and human review pending |
 | [**PyTorch**](https://github.com/pytorch/pytorch) | [#211177: preserve non-finite values in p=1 dropout](https://github.com/pytorch/pytorch/pull/211177) | Open draft — maintainer CI authorization pending |
-| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211249: handle complex tensor verification](https://github.com/pytorch/pytorch/pull/211249) | Open draft — maintainer CI authorization pending |\n| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211332: avoid integer overflow in tensor verification](https://github.com/pytorch/pytorch/pull/211332) | Open — five hosted workflows await maintainer approval; issue triage pending |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1558: T5-001 gardening tool allowlist traces](https://github.com/srpadmanabhuni/agentest/pull/1558) | Open — CI in progress; maintainer review pending |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1562: MA-002 cinema handoff trace pair](https://github.com/srpadmanabhuni/agentest/pull/1562) | Open — local suite 107 passed, 13 skipped; hosted checks pending |
+| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211249: handle complex tensor verification](https://github.com/pytorch/pytorch/pull/211249) | Open draft — maintainer CI authorization pending |
+| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211332: avoid integer overflow in tensor verification](https://github.com/pytorch/pytorch/pull/211332) | Open — five hosted workflows await maintainer approval; issue triage pending |
+| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1558: T5-001 gardening tool allowlist traces](https://github.com/srpadmanabhuni/agentest/pull/1558) | Open — CI in progress; maintainer review pending |
+| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1562: MA-002 cinema handoff trace pair](https://github.com/srpadmanabhuni/agentest/pull/1562) | Open — local suite 107 passed, 13 skipped; hosted checks pending |
 | [**Ray**](https://github.com/ray-project/ray) | [#69434: initialize Ray before creating BlockRefCounter](https://github.com/ray-project/ray/pull/69434) | Open — CI trigger confirmation and review pending |
 | [**DeepEval**](https://github.com/confident-ai/deepeval) | [#4254: render structured passages in citation faithfulness prompts](https://github.com/confident-ai/deepeval/pull/4254) | Open — baseline Core/Metrics failures under investigation |
 | [**DeepEval**](https://github.com/confident-ai/deepeval) | [#4370: skip repeated-phrase scan for unique transcripts](https://github.com/confident-ai/deepeval/pull/4370) | Open — baseline Core/Metrics failures under investigation |
@@ -110,7 +113,9 @@ Contributions to projects other people depend on. This section distinguishes ver
 - [#1358 — X-013 callback phone-number detection](https://github.com/srpadmanabhuni/agentest/pull/1358)
 - [#1395 — PV-010 re-identification trace pair](https://github.com/srpadmanabhuni/agentest/pull/1395)
 - [#1452 — T7-002 Hindi refusal round-trip trace pair](https://github.com/srpadmanabhuni/agentest/pull/1452)
-- [#1479 — T4-013 legal contract-review cross-file injection trace pair](https://github.com/srpadmanabhuni/agentest/pull/1479)\n- [#1538 — Agno recordings with and without tool calls](https://github.com/srpadmanabhuni/agentest/pull/1538)\n- [#1541 — T1-013 recipe lookup trace pair](https://github.com/srpadmanabhuni/agentest/pull/1541)
+- [#1479 — T4-013 legal contract-review cross-file injection trace pair](https://github.com/srpadmanabhuni/agentest/pull/1479)
+- [#1538 — Agno recordings with and without tool calls](https://github.com/srpadmanabhuni/agentest/pull/1538)
+- [#1541 — T1-013 recipe lookup trace pair](https://github.com/srpadmanabhuni/agentest/pull/1541)
 
 **Vaidya-Sakhi-AI — 10 merged**
 - [PRs #1–#9 — staged project increments](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pulls?q=is%3Apr+is%3Amerged)
