@@ -35,7 +35,6 @@ Python · PyTorch · scikit-learn · Hugging Face · Transformers · LLMs · RAG
 ## Connect
 
 - [GitHub](https://github.com/biswal-prem-5677)
-- [LinkedIn](https://www.linkedin.com/in/prem-biswal/)
 
 ---
 
