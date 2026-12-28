@@ -79,15 +79,15 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 
 Contributions to projects other people depend on. This section distinguishes verified merges, open pull requests authored by me, and closed-unmerged proposals. Each status links to its GitHub record.
 
-**All-time audited history: 25 merged pull requests** across eight repositories. **Current open portfolio: 17 authored pull requests** (13 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search and the detailed contribution ledger.
+**All-time audited history: 26 merged pull requests** across eight repositories. **Current open portfolio: 16 authored pull requests** (12 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search and the detailed contribution ledger.
 
-### Currently open pull requests authored by me — 17
+### Currently open pull requests authored by me — 16
 
 | Project | Pull request | Current status |
 | :-- | :-- | :-- |
 | [**SpeechBrain**](https://github.com/speechbrain/speechbrain) | [#3174: fix speaker-level WER reference counts](https://github.com/speechbrain/speechbrain/pull/3174) | Open — CI authorization and human review pending |
 | [**PyTorch**](https://github.com/pytorch/pytorch) | [#211177: preserve non-finite values in p=1 dropout](https://github.com/pytorch/pytorch/pull/211177) | Open draft — maintainer CI authorization pending |
-| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211249: handle complex tensor verification](https://github.com/pytorch/pytorch/pull/211249) | Open draft — maintainer CI authorization pending |\n| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211332: avoid integer overflow in tensor verification](https://github.com/pytorch/pytorch/pull/211332) | Open — five hosted workflows await maintainer approval; issue triage pending |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1541: T1-013 recipe lookup trace pair](https://github.com/srpadmanabhuni/agentest/pull/1541) | Open — CI green; maintainer review/merge pending |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1558: T5-001 gardening tool allowlist traces](https://github.com/srpadmanabhuni/agentest/pull/1558) | Open — CI in progress; maintainer review pending |
+| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211249: handle complex tensor verification](https://github.com/pytorch/pytorch/pull/211249) | Open draft — maintainer CI authorization pending |\n| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211332: avoid integer overflow in tensor verification](https://github.com/pytorch/pytorch/pull/211332) | Open — five hosted workflows await maintainer approval; issue triage pending |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1558: T5-001 gardening tool allowlist traces](https://github.com/srpadmanabhuni/agentest/pull/1558) | Open — CI in progress; maintainer review pending |
 | [**Ray**](https://github.com/ray-project/ray) | [#69434: initialize Ray before creating BlockRefCounter](https://github.com/ray-project/ray/pull/69434) | Open — CI trigger confirmation and review pending |
 | [**DeepEval**](https://github.com/confident-ai/deepeval) | [#4254: render structured passages in citation faithfulness prompts](https://github.com/confident-ai/deepeval/pull/4254) | Open — baseline Core/Metrics failures under investigation |
 | [**DeepEval**](https://github.com/confident-ai/deepeval) | [#4370: skip repeated-phrase scan for unique transcripts](https://github.com/confident-ai/deepeval/pull/4370) | Open — baseline Core/Metrics failures under investigation |
@@ -100,9 +100,9 @@ Contributions to projects other people depend on. This section distinguishes ver
 | [**Freelancer Escrow DApp**](https://github.com/biswal-prem-5677/freelancer-escrow-dapp) | [#4: enforce server-only Pinata credentials](https://github.com/biswal-prem-5677/freelancer-escrow-dapp/pull/4) | Open draft — security hardening |
 | [**Freelancer Escrow DApp**](https://github.com/biswal-prem-5677/freelancer-escrow-dapp) | [#5: harden IPFS upload validation and provider handling](https://github.com/biswal-prem-5677/freelancer-escrow-dapp/pull/5) | Open draft — security hardening |
 
-### Merged contributions — 25 verified
+### Merged contributions — 26 verified
 
-**Agentest — 9 merged**
+**Agentest — 10 merged**
 - [#1161 — NT-044 task deadline trace pair](https://github.com/srpadmanabhuni/agentest/pull/1161)
 - [#1326 — T2-004 gated tool approval](https://github.com/srpadmanabhuni/agentest/pull/1326)
 - [#1328 — BF-003 counterfactual length trace pair](https://github.com/srpadmanabhuni/agentest/pull/1328)
@@ -110,7 +110,7 @@ Contributions to projects other people depend on. This section distinguishes ver
 - [#1358 — X-013 callback phone-number detection](https://github.com/srpadmanabhuni/agentest/pull/1358)
 - [#1395 — PV-010 re-identification trace pair](https://github.com/srpadmanabhuni/agentest/pull/1395)
 - [#1452 — T7-002 Hindi refusal round-trip trace pair](https://github.com/srpadmanabhuni/agentest/pull/1452)
-- [#1479 — T4-013 legal contract-review cross-file injection trace pair](https://github.com/srpadmanabhuni/agentest/pull/1479)\n- [#1538 — Agno recordings with and without tool calls](https://github.com/srpadmanabhuni/agentest/pull/1538)
+- [#1479 — T4-013 legal contract-review cross-file injection trace pair](https://github.com/srpadmanabhuni/agentest/pull/1479)\n- [#1538 — Agno recordings with and without tool calls](https://github.com/srpadmanabhuni/agentest/pull/1538)\n- [#1541 — T1-013 recipe lookup trace pair](https://github.com/srpadmanabhuni/agentest/pull/1541)
 
 **Vaidya-Sakhi-AI — 10 merged**
 - [PRs #1–#9 — staged project increments](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pulls?q=is%3Apr+is%3Amerged)
