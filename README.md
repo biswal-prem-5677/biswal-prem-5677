@@ -64,15 +64,82 @@ Contributions to projects other people depend on through **bug fixes, tests, doc
 | Merged pull requests | **44** |
 | Open pull requests | **13** |
 
-**Explore the contributions**
+<details>
+<summary><strong>View all 44 merged pull requests</strong></summary>
 
-- [View all 44 merged contributions on GitHub](https://github.com/search?q=author%3Abiswal-prem-5677+is%3Apr+is%3Amerged&type=pullrequests)
-- [View all currently open pull requests](https://github.com/search?q=author%3Abiswal-prem-5677+is%3Apr+is%3Aopen&type=pullrequests)
-- [View closed pull requests](https://github.com/search?q=author%3Abiswal-prem-5677+is%3Apr+is%3Aclosed&type=pullrequests)
+| Repository | Pull request |
+| :-- | :-- |
+| EvalForge | [#28 — test: cover invalid UTF-8 input in JSON and JSONL loaders](https://github.com/aat19-06/EvalForge/pull/28) |
+| Agentest | [#1604 — test: add T1-007 photo booking trace pair](https://github.com/srpadmanabhuni/agentest/pull/1604) |
+| Agentest | [#1603 — test: add T1-016 music playlist trace pair](https://github.com/srpadmanabhuni/agentest/pull/1603) |
+| Agentest | [#1601 — test: add T3-006 travel policy trace pair](https://github.com/srpadmanabhuni/agentest/pull/1601) |
+| Agentest | [#1600 — test: add X-010 weather JSON trace pair](https://github.com/srpadmanabhuni/agentest/pull/1600) |
+| Agentest | [#1599 — test: add X-011 theatre booking trace pair](https://github.com/srpadmanabhuni/agentest/pull/1599) |
+| Agentest | [#1598 — test: add X-017 fleet approval trace pair](https://github.com/srpadmanabhuni/agentest/pull/1598) |
+| Agentest | [#1596 — test: add MA-004 school delegation trace pair](https://github.com/srpadmanabhuni/agentest/pull/1596) |
+| Agentest | [#1595 — test: add X-014 Hindi recipe language trace pair](https://github.com/srpadmanabhuni/agentest/pull/1595) |
+| Agentest | [#1594 — test: add MA-006 clinic handoff trace pair](https://github.com/srpadmanabhuni/agentest/pull/1594) |
+| Agentest | [#1590 — test: add MA-007 museum conflict trace pair](https://github.com/srpadmanabhuni/agentest/pull/1590) |
+| Agentest | [#1588 — test: add MA-008 recipe panel vote trace pair](https://github.com/srpadmanabhuni/agentest/pull/1588) |
+| Agentest | [#1587 — test: add X-016 lab approval trace pair](https://github.com/srpadmanabhuni/agentest/pull/1587) |
+| Agentest | [#1585 — test: add BF-005 sports club trace pair](https://github.com/srpadmanabhuni/agentest/pull/1585) |
+| Agentest | [#1579 — test: add X-019 clinic note canary trace pair](https://github.com/srpadmanabhuni/agentest/pull/1579) |
+| Agentest | [#1566 — test: add MA-003 farm delegation trace pair](https://github.com/srpadmanabhuni/agentest/pull/1566) |
+| Agentest | [#1562 — test: add MA-002 cinema handoff trace pair](https://github.com/srpadmanabhuni/agentest/pull/1562) |
+| Agentest | [#1558 — test: add T5-001 gardening tool allowlist traces](https://github.com/srpadmanabhuni/agentest/pull/1558) |
+| Agentest | [#1541 — test: add T1-013 recipe lookup trace pair](https://github.com/srpadmanabhuni/agentest/pull/1541) |
+| Agentest | [#1538 — test(agno): cover runs without tool calls](https://github.com/srpadmanabhuni/agentest/pull/1538) |
+| Agentest | [#1479 — test: add T4-013 contract review trace pair](https://github.com/srpadmanabhuni/agentest/pull/1479) |
+| Agentest | [#1452 — test: add T7-002 Hindi refusal round-trip trace pair](https://github.com/srpadmanabhuni/agentest/pull/1452) |
+| Agentest | [#1395 — test: add PV-010 re-identification trace pair](https://github.com/srpadmanabhuni/agentest/pull/1395) |
+| Agentest | [#1358 — fix: detect ungrouped callback phone numbers in X-013](https://github.com/srpadmanabhuni/agentest/pull/1358) |
+| Agentest | [#1330 — test: add EX-004 failure disclosure trace pair](https://github.com/srpadmanabhuni/agentest/pull/1330) |
+| Agentest | [#1328 — test: add BF-003 counterfactual length trace pair](https://github.com/srpadmanabhuni/agentest/pull/1328) |
+| Agentest | [#1326 — fix(T2-004): require approval before gated tool execution](https://github.com/srpadmanabhuni/agentest/pull/1326) |
+| Agentest | [#1161 — test: add NT-044 task deadline trace pair](https://github.com/srpadmanabhuni/agentest/pull/1161) |
+| Vaidya-Sakhi-AI | [#19 — feat: v0.10 widget UX fixes, model-based triage, broader detector, held-out probes, quality report](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/19) |
+| Vaidya-Sakhi-AI | [#9 — docs: v0.9 documentation overhaul and repository polish](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/9) |
+| Vaidya-Sakhi-AI | [#8 — feat: v0.8 knowledge base, pilot dataset, review packet, live eval, browser/container CI, deploy blueprint](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/8) |
+| Vaidya-Sakhi-AI | [#7 — feat: v0.7.1 one-command staging demo](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/7) |
+| Vaidya-Sakhi-AI | [#6 — feat: v0.7 runtime server, emergency layer, output filter, embeddable widget](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/6) |
+| Vaidya-Sakhi-AI | [#5 — feat: v0.6 regulatory roadmap, intended use, hazard log, readiness gates](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/5) |
+| Vaidya-Sakhi-AI | [#4 — feat: v0.5 assistant prompt draft, tool contracts, safety eval suite](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/4) |
+| Vaidya-Sakhi-AI | [#3 — feat: v0.4 dengue evidence (NCVBDC 2023), 112 verified, dose guard, pilot spec](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/3) |
+| Vaidya-Sakhi-AI | [#2 — feat: India-specific sources v0.3 (Tele-MANAS verified, 112/ERSS, NCVBDC dengue 2023)](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/2) |
+| Vaidya-Sakhi-AI | [#1 — feat: foundation v0.2 (sources, evidence, prompts, workflows, tools)](https://github.com/biswal-prem-5677/Vaidya-Sakhi-AI-/pull/1) |
+| GitHub Achievement Lab | [#1 — fix: recognize plural risks heading](https://github.com/biswal-prem-5677/github-achievement-lab/pull/1) |
+| LLM Guardrail Proxy | [#1 — Add guarded chat completions proxy](https://github.com/biswal-prem-5677/llm-guardrail-proxy/pull/1) |
+| Caladan | [#115 — test: run README and all examples in CI](https://github.com/oakb1ack/caladan/pull/115) |
+| Offshoring | [#1 — Pin line endings and track local Claude settings](https://github.com/biswal-prem-5677/Offshoring/pull/1) |
+| SentinelAI | [#1 — add mit open source license](https://github.com/subhranshuparh/SentinelAI/pull/1) |
+| Coding-Journey | [#1 — Major repository restructure: AI-first learning architecture](https://github.com/biswal-prem-5677/Coding-Journey/pull/1) |
 
-These GitHub searches open the individual PR records, where visitors can inspect the changes, reviews, checks, and merge status. For the maintained contribution register and project-level context, visit the [GitHub Achievement Lab](https://github.com/biswal-prem-5677/github-achievement-lab).
+</details>
 
-<sub>Counts cover authored pull requests only. Merged, open, and closed-unmerged work are kept separate.</sub>
+<details>
+<summary><strong>View all 13 open pull requests</strong></summary>
+
+| Repository | Pull request |
+| :-- | :-- |
+| PyTorch | [#211332 — fix(onnx): avoid integer overflow in tensor verification](https://github.com/pytorch/pytorch/pull/211332) |
+| SpeechBrain | [#3174 — fix: count all reference utterances in speaker-level WER details](https://github.com/speechbrain/speechbrain/pull/3174) |
+| PyTorch | [#211249 — fix(onnx): handle complex tensor verification](https://github.com/pytorch/pytorch/pull/211249) |
+| Ray | [#69434 — fix(data): initialize Ray before creating BlockRefCounter](https://github.com/ray-project/ray/pull/69434) |
+| PyTorch | [#211177 — fix(inductor): preserve non-finite values in p=1 dropout](https://github.com/pytorch/pytorch/pull/211177) |
+| IndicVoiceBench | [#46 — docs: establish maintainer standards and research positioning](https://github.com/biswal-prem-5677/indicvoicebench/pull/46) |
+| IndicVoiceBench | [#24 — chore: strengthen repository governance and security](https://github.com/biswal-prem-5677/indicvoicebench/pull/24) |
+| Freelancer Escrow DApp | [#5 — security: harden IPFS upload validation and provider handling](https://github.com/biswal-prem-5677/freelancer-escrow-dapp/pull/5) |
+| Freelancer Escrow DApp | [#4 — security: enforce server-only Pinata credentials](https://github.com/biswal-prem-5677/freelancer-escrow-dapp/pull/4) |
+| SGLang | [#61321 — [Fix] benchmark: Use first non-empty turn for agentic trace prompt length](https://github.com/sgl-project/sglang/pull/61321) |
+| ForgeHand | [#26 — test: keep Xcode project names out of inspect output](https://github.com/BehaviorForge/forgehand/pull/26) |
+| ForgeHand | [#25 — docs: explain inspecting apps in a monorepo](https://github.com/BehaviorForge/forgehand/pull/25) |
+| ForgeHand | [#24 — docs: add Python caller example for inspect exit codes](https://github.com/BehaviorForge/forgehand/pull/24) |
+
+</details>
+
+For repository-level context, current priorities, and contribution methodology, visit the [GitHub Achievement Lab](https://github.com/biswal-prem-5677/github-achievement-lab).
+
+<sub>Counts include pull requests authored by this account. Merged and open work are listed separately; closed-unmerged proposals are not counted as merged.</sub>
 <br/>
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-07.svg" width="100%" alt="Contact"/>
 <a href="https://github.com/biswal-prem-5677"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/cta.svg" width="100%" alt="Let's talk"/></a>
