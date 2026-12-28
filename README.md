@@ -79,15 +79,15 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 
 Contributions to projects other people depend on. This section distinguishes verified merges, open pull requests authored by me, and closed-unmerged proposals. Each status links to its GitHub record.
 
-**All-time audited history: 26 merged pull requests** across eight repositories. **Current open portfolio: 16 authored pull requests** (12 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search and the detailed contribution ledger.
+**All-time audited history: 26 merged pull requests** across eight repositories. **Current open portfolio: 17 authored pull requests** (13 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search and the detailed contribution ledger.
 
-### Currently open pull requests authored by me — 16
+### Currently open pull requests authored by me — 17
 
 | Project | Pull request | Current status |
 | :-- | :-- | :-- |
 | [**SpeechBrain**](https://github.com/speechbrain/speechbrain) | [#3174: fix speaker-level WER reference counts](https://github.com/speechbrain/speechbrain/pull/3174) | Open — CI authorization and human review pending |
 | [**PyTorch**](https://github.com/pytorch/pytorch) | [#211177: preserve non-finite values in p=1 dropout](https://github.com/pytorch/pytorch/pull/211177) | Open draft — maintainer CI authorization pending |
-| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211249: handle complex tensor verification](https://github.com/pytorch/pytorch/pull/211249) | Open draft — maintainer CI authorization pending |\n| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211332: avoid integer overflow in tensor verification](https://github.com/pytorch/pytorch/pull/211332) | Open — five hosted workflows await maintainer approval; issue triage pending |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1558: T5-001 gardening tool allowlist traces](https://github.com/srpadmanabhuni/agentest/pull/1558) | Open — CI in progress; maintainer review pending |
+| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211249: handle complex tensor verification](https://github.com/pytorch/pytorch/pull/211249) | Open draft — maintainer CI authorization pending |\n| [**PyTorch**](https://github.com/pytorch/pytorch) | [#211332: avoid integer overflow in tensor verification](https://github.com/pytorch/pytorch/pull/211332) | Open — five hosted workflows await maintainer approval; issue triage pending |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1558: T5-001 gardening tool allowlist traces](https://github.com/srpadmanabhuni/agentest/pull/1558) | Open — CI in progress; maintainer review pending |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1562: MA-002 cinema handoff trace pair](https://github.com/srpadmanabhuni/agentest/pull/1562) | Open — local suite 107 passed, 13 skipped; hosted checks pending |
 | [**Ray**](https://github.com/ray-project/ray) | [#69434: initialize Ray before creating BlockRefCounter](https://github.com/ray-project/ray/pull/69434) | Open — CI trigger confirmation and review pending |
 | [**DeepEval**](https://github.com/confident-ai/deepeval) | [#4254: render structured passages in citation faithfulness prompts](https://github.com/confident-ai/deepeval/pull/4254) | Open — baseline Core/Metrics failures under investigation |
 | [**DeepEval**](https://github.com/confident-ai/deepeval) | [#4370: skip repeated-phrase scan for unique transcripts](https://github.com/confident-ai/deepeval/pull/4370) | Open — baseline Core/Metrics failures under investigation |
