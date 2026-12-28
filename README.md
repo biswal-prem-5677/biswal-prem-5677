@@ -50,13 +50,13 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-06.svg" width="100%" alt="Open source"/>
 Contributions to projects other people depend on. This section distinguishes verified merges, currently open authored pull requests, and closed-unmerged proposals. Every status links to its GitHub record.
 
-**All-time audited history: 29 merged pull requests.** **Current open portfolio: 25 authored pull requests** (21 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search on 28 December 2026.
+**All-time audited history: 29 merged pull requests.** **Current open portfolio: 26 authored pull requests** (22 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search on 28 December 2026.
 
-### Currently open pull requests authored by me — 25
+### Currently open pull requests authored by me — 26
 
 | Project | Pull request | Current status |
 | :-- | :-- | :-- |
-| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1600: X-010 weather JSON trace pair](https://github.com/srpadmanabhuni/agentest/pull/1600) | Open — first-time-contributor passed; CI and verdict-diff queued |
+| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1601: T3-006 travel policy-version trace pair](https://github.com/srpadmanabhuni/agentest/pull/1601) | Open — local suite 114 passed, 13 skipped; hosted checks pending |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1600: X-010 weather JSON trace pair](https://github.com/srpadmanabhuni/agentest/pull/1600) | Open — first-time-contributor passed; CI and verdict-diff queued |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1599: X-011 theatre booking trace pair](https://github.com/srpadmanabhuni/agentest/pull/1599) | Open — first-time-contributor passed; CI and verdict-diff queued |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1598: X-017 fleet approval trace pair](https://github.com/srpadmanabhuni/agentest/pull/1598) | Open — verdict-diff and first-time-contributor passed; CI queued |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1597: X-021 library search reply trace pair](https://github.com/srpadmanabhuni/agentest/pull/1597) | Open — verdict-diff and first-time-contributor passed; CI queued |
