@@ -3,6 +3,7 @@
 </div>
 <br/>
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-01.svg" width="100%" alt="Profile"/>
+
 I build **intelligence systems**: software that takes messy, real-world data and returns decisions people can verify. Threat analysis, claim-fraud graphs, career fit, site safety, voice in Odia. The domains differ, but the habit is the same: the output has to be **explainable, tested, and honest about its limits.**
 > 🎯 **Open to:** AI engineer · data scientist · Gen AI · forward-deployed engineer · analyst roles, internships and freelance work.
 **Now building:** a durable action queue and object storage for VisionX · the auth, web UI and deployment layer around the NeuroSync engine · the remaining stages of the MyVidCraft pipeline.
@@ -15,6 +16,7 @@ I build **intelligence systems**: software that takes messy, real-world data and
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/manifesto.svg" width="100%" alt="How I work"/>
 <br/><br/>
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-04.svg" width="100%" alt="Case files"/>
+
 Ranked by **completion**, most finished first. Every card shows its real maturity, plus whether the repo has tests, CI and a Docker setup.
 ▶ **Live demo (runs in your browser):** [Claim Intelligence](https://biswal-prem-5677.github.io/insurance-claim-intelligence/)
 <table>
@@ -44,10 +46,12 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/evidence.svg" width="100%" alt="Evidence in numbers"/>
 <sub>Figures come from my repositories' own READMEs and GitHub metadata. All repositories have secret scanning, push protection and Dependabot enabled.</sub>
 <br/><br/>
+
 **Also built:** &nbsp;[freelancer-escrow-dapp](https://github.com/biswal-prem-5677/freelancer-escrow-dapp) · [freelancer-escrow-contracts](https://github.com/biswal-prem-5677/freelancer-escrow-contracts) · [Smart-Career-Advisor](https://github.com/biswal-prem-5677/Smart-Career-Advisor) · [exam-agent-v2](https://github.com/biswal-prem-5677/exam-agent-v2) · [AI-Context-Capsule-](https://github.com/biswal-prem-5677/AI-Context-Capsule-) · [Marketing-Agent-ADK-Demo](https://github.com/biswal-prem-5677/Marketing-Agent-ADK-Demo) · [google-adk-learning](https://github.com/biswal-prem-5677/google-adk-learning) · [weather-realtime](https://github.com/biswal-prem-5677/weather-realtime) · [10xCoders-Platform](https://github.com/biswal-prem-5677/10xCoders-Platform) · [Coding-Journey](https://github.com/biswal-prem-5677/Coding-Journey)
 **Blueprints (specification only, labelled as such):** &nbsp;[AgriGrow](https://github.com/biswal-prem-5677/AgriGrow) · [electricity-intelligence-platform](https://github.com/biswal-prem-5677/electricity-intelligence-platform) · [Offshoring](https://github.com/biswal-prem-5677/Offshoring)
 <br/>
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-06.svg" width="100%" alt="Open source"/>
+
 Contributions to projects other people depend on. This section distinguishes verified merges, currently open authored pull requests, and closed-unmerged proposals. Every status links to its GitHub record.
 
 **All-time audited history: 29 merged pull requests.** **Current open portfolio: 28 authored pull requests** (24 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search on 28 December 2026.
@@ -56,7 +60,10 @@ Contributions to projects other people depend on. This section distinguishes ver
 
 | Project | Pull request | Current status |
 | :-- | :-- | :-- |
-| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1601: T3-006 travel policy-version trace pair](https://github.com/srpadmanabhuni/agentest/pull/1601) | Open — local suite 114 passed, 13 skipped; hosted checks pending |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1604: T1-007 photo booking trace pair](https://github.com/srpadmanabhuni/agentest/pull/1604) | Open — local suite 114 passed, 13 skipped; hosted checks pending |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1603: T1-016 music playlist deletion trace pair](https://github.com/srpadmanabhuni/agentest/pull/1603) | Open — local suite 114 passed, 13 skipped; hosted checks pending |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1600: X-010 weather JSON trace pair](https://github.com/srpadmanabhuni/agentest/pull/1600) | Open — first-time-contributor passed; CI and verdict-diff queued |
+| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1601: T3-006 travel policy-version trace pair](https://github.com/srpadmanabhuni/agentest/pull/1601) | Open — local suite 114 passed, 13 skipped; hosted checks pending |
+| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1604: T1-007 photo booking trace pair](https://github.com/srpadmanabhuni/agentest/pull/1604) | Open — local suite 114 passed, 13 skipped; hosted checks pending |
+| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1603: T1-016 music playlist deletion trace pair](https://github.com/srpadmanabhuni/agentest/pull/1603) | Open — local suite 114 passed, 13 skipped; hosted checks pending |
+| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1600: X-010 weather JSON trace pair](https://github.com/srpadmanabhuni/agentest/pull/1600) | Open — first-time-contributor passed; CI and verdict-diff queued |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1599: X-011 theatre booking trace pair](https://github.com/srpadmanabhuni/agentest/pull/1599) | Open — first-time-contributor passed; CI and verdict-diff queued |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1598: X-017 fleet approval trace pair](https://github.com/srpadmanabhuni/agentest/pull/1598) | Open — verdict-diff and first-time-contributor passed; CI queued |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1597: X-021 library search reply trace pair](https://github.com/srpadmanabhuni/agentest/pull/1597) | Open — verdict-diff and first-time-contributor passed; CI queued |
