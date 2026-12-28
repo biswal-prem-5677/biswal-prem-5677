@@ -6,8 +6,11 @@
 
 I build **intelligence systems**: software that takes messy, real-world data and returns decisions people can verify. Threat analysis, claim-fraud graphs, career fit, site safety, voice in Odia. The domains differ, but the habit is the same: the output has to be **explainable, tested, and honest about its limits.**
 > 🎯 **Open to:** AI engineer · data scientist · Gen AI · forward-deployed engineer · analyst roles, internships and freelance work.
+
 **Now building:** a durable action queue and object storage for VisionX · the auth, web UI and deployment layer around the NeuroSync engine · the remaining stages of the MyVidCraft pipeline.
+
 <br/>
+
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-02.svg" width="100%" alt="Arsenal"/>
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/marquee.svg" width="100%" alt="Technology stack, scrolling"/>
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/arsenal.svg" width="100%" alt="Technology arsenal by category"/>
