@@ -49,8 +49,8 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 <br/>
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-06.svg" width="100%" alt="Open source"/>
 Contributions to projects other people depend on. This section distinguishes verified merges, open pull requests authored by me, and closed-unmerged proposals. Each status links to its GitHub record.
-**All-time audited history: 28 merged pull requests** across eight repositories. **Current open portfolio: 15 authored pull requests** (11 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search and the detailed contribution ledger.
-### Currently open pull requests authored by me — 15
+**All-time audited history: 28 merged pull requests** across eight repositories. **Current open portfolio: 16 authored pull requests** (12 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search and the detailed contribution ledger.
+### Currently open pull requests authored by me — 16
 | Project | Pull request | Current status |
 | :-- | :-- | :-- |
 | [**SpeechBrain**](https://github.com/speechbrain/speechbrain) | [#3174: fix speaker-level WER reference counts](https://github.com/speechbrain/speechbrain/pull/3174) | Open — CI authorization and human review pending |
@@ -59,6 +59,7 @@ Contributions to projects other people depend on. This section distinguishes ver
 | [**PyTorch**](https://github.com/pytorch/pytorch) | [#211332: avoid integer overflow in tensor verification](https://github.com/pytorch/pytorch/pull/211332) | Open — five hosted workflows await maintainer approval; issue triage pending |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1566: MA-003 farm delegation trace pair](https://github.com/srpadmanabhuni/agentest/pull/1566) | Open — local suite 110 passed, 13 skipped; changelog BOM fixed; verdict-diff and Python 3.12 passed; Python 3.11 and Windows jobs pending |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1579: X-019 clinic note canary trace pair](https://github.com/srpadmanabhuni/agentest/pull/1579) | Open — local suite 111 passed, 13 skipped; changelog tests 2 passed; Ruff/JSON/diff checks clean; hosted checks pending |
+| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1585: BF-005 sports club fairness trace pair](https://github.com/srpadmanabhuni/agentest/pull/1585) | Open — local suite 112 passed, 13 skipped; Ruff/JSON/diff checks passed; hosted checks pending |
 | [**Ray**](https://github.com/ray-project/ray) | [#69434: initialize Ray before creating BlockRefCounter](https://github.com/ray-project/ray/pull/69434) | Open — CI trigger confirmation and review pending |
 | [**SGLang**](https://github.com/sgl-project/sglang) | [#61321: use first non-empty turn for agentic trace prompt length](https://github.com/sgl-project/sglang/pull/61321) | Open — maintainer-authorized CI rerun pending |
 | [**BehaviorForge/ForgeHand**](https://github.com/BehaviorForge/forgehand) | [#24: add Python caller example for inspect exit codes](https://github.com/BehaviorForge/forgehand/pull/24) | Open — review pending |
