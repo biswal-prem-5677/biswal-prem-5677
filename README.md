@@ -49,8 +49,8 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 <br/>
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-06.svg" width="100%" alt="Open source"/>
 Contributions to projects other people depend on. This section distinguishes verified merges, open pull requests authored by me, and closed-unmerged proposals. Each status links to its GitHub record.
-**All-time audited history: 29 merged pull requests** across eight repositories. **Current open portfolio: 17 authored pull requests** (13 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search and the detailed contribution ledger.
-### Currently open pull requests authored by me — 17
+**All-time audited history: 29 merged pull requests** across eight repositories. **Current open portfolio: 18 authored pull requests** (14 external-project PRs and 4 in repositories I own). Counts are based on GitHub's authored-PR search and the detailed contribution ledger.
+### Currently open pull requests authored by me — 18
 | Project | Pull request | Current status |
 | :-- | :-- | :-- |
 | [**SpeechBrain**](https://github.com/speechbrain/speechbrain) | [#3174: fix speaker-level WER reference counts](https://github.com/speechbrain/speechbrain/pull/3174) | Open — CI authorization and human review pending |
@@ -59,7 +59,7 @@ Contributions to projects other people depend on. This section distinguishes ver
 | [**PyTorch**](https://github.com/pytorch/pytorch) | [#211332: avoid integer overflow in tensor verification](https://github.com/pytorch/pytorch/pull/211332) | Open — five hosted workflows await maintainer approval; issue triage pending |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1579: X-019 clinic note canary trace pair](https://github.com/srpadmanabhuni/agentest/pull/1579) | Open — local suite 111 passed, 13 skipped; changelog tests 2 passed; Ruff/JSON/diff checks clean; hosted checks pending |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1587: X-016 lab approval trace pair](https://github.com/srpadmanabhuni/agentest/pull/1587) | Open — 112 passed, 13 skipped; focused/changelog tests 3 passed; Ruff/JSON/diff clean; hosted checks pending |
-| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1588: MA-008 recipe panel vote trace pair](https://github.com/srpadmanabhuni/agentest/pull/1588) | Open — focused test 1 passed; verdict-diff and first-time-contributor passed; hosted CI queued |
+| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1588: MA-008 recipe panel vote trace pair](https://github.com/srpadmanabhuni/agentest/pull/1588) | Open — focused test 1 passed; verdict-diff and first-time-contributor passed; hosted CI queued |\n| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1590: MA-007 museum conflict trace pair](https://github.com/srpadmanabhuni/agentest/pull/1590) | Open — local suite 112 passed, 13 skipped; Ruff/JSON/diff checks passed; hosted checks queued |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1585: BF-005 sports club fairness trace pair](https://github.com/srpadmanabhuni/agentest/pull/1585) | Open — local suite 112 passed, 13 skipped; Ruff/JSON/diff checks passed; hosted checks pending |
 | [**Ray**](https://github.com/ray-project/ray) | [#69434: initialize Ray before creating BlockRefCounter](https://github.com/ray-project/ray/pull/69434) | Open — CI trigger confirmation and review pending |
 | [**SGLang**](https://github.com/sgl-project/sglang) | [#61321: use first non-empty turn for agentic trace prompt length](https://github.com/sgl-project/sglang/pull/61321) | Open — maintainer-authorized CI rerun pending |
