@@ -64,8 +64,8 @@ Contributions to projects other people depend on. This section distinguishes ver
 | Project | Pull request | Current status |
 | :-- | :-- | :-- |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1601: T3-006 travel policy-version trace pair](https://github.com/srpadmanabhuni/agentest/pull/1601) | Open — local suite 114 passed, 13 skipped; hosted checks pending |
-| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1604: T1-007 photo booking trace pair](https://github.com/srpadmanabhuni/agentest/pull/1604) | Open — local suite 114 passed, 13 skipped; hosted checks pending |
-| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1603: T1-016 music playlist deletion trace pair](https://github.com/srpadmanabhuni/agentest/pull/1603) | Open — local suite 114 passed, 13 skipped; hosted checks pending |
+| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1604: T1-007 photo booking trace pair](https://github.com/srpadmanabhuni/agentest/pull/1604) | Open — all three hosted workflows passed |
+| [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1603: T1-016 music playlist deletion trace pair](https://github.com/srpadmanabhuni/agentest/pull/1603) | Open — all three hosted workflows passed |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1600: X-010 weather JSON trace pair](https://github.com/srpadmanabhuni/agentest/pull/1600) | Open — first-time-contributor passed; CI and verdict-diff queued |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1599: X-011 theatre booking trace pair](https://github.com/srpadmanabhuni/agentest/pull/1599) | Open — first-time-contributor passed; CI and verdict-diff queued |
 | [**Agentest**](https://github.com/srpadmanabhuni/agentest) | [#1598: X-017 fleet approval trace pair](https://github.com/srpadmanabhuni/agentest/pull/1598) | Open — verdict-diff and first-time-contributor passed; CI queued |
