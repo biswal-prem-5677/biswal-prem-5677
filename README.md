@@ -55,7 +55,7 @@ Ranked by **completion**, most finished first. Every card shows its real maturit
 <br/>
 <img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-06.svg" width="100%" alt="Open source"/>
 
-Contributions to projects other people depend on: **bug fixes, tests, documContributions to projects other people depend on: **bug fixes, tests, documentation, and evaluation improvements** across AI infrastructure, agent tooling, and machine-learning projects. This section keeps the work visible without forcing the full PR ledger into the main scroll.
+Contributions to projects other people depend on: **bug fixes, tests, documentation, and evaluation improvements** across AI infrastructure, agent tooling, and machine-learning projects. The work is still fully documented below; the sections are grouped by outcome and can be expanded when someone wants the detail.
 
 **Latest recorded portfolio — 28 December 2026**
 
@@ -66,12 +66,10 @@ Contributions to projects other people depend on: **bug fixes, tests, documContr
 | Daily substantive PRs opened | **23 / 25** |
 | Daily substantive discussion replies | **63 / 50** |
 
-The contribution record is organized by outcome: merged work, active proposals, and closed-unmerged work. Expand a section to inspect the itemized history. The [GitHub Achievement Lab](https://github.com/biswal-prem-5677/github-achievement-lab) contains the maintained current register and review dependencies.
+The itemized historical audit is retained below. Its earlier 29-merged / 28-open counts are explicitly dated and should not be confused with the latest portfolio snapshot. For the maintained current register and review dependencies, see the [GitHub Achievement Lab](https://github.com/biswal-prem-5677/github-achievement-lab).
 
 <details>
-<summary><strong>Full itemized contribution history — earlier 28 December audit</strong> (29 merged · 28 open at that audit)</summary>
-
-**Earlier itemized audit — 28 December 2026.** The detailed lists below preserve the PR-by-PR record from that audit (29 merged, 28 open at that time). These are historical entries, not the current portfolio totals.
+<summary><strong>Open pull requests — itemized historical audit (28)</strong></summary>
 
 ### Currently open pull requests authored by me — 28
 
@@ -106,6 +104,11 @@ The contribution record is organized by outcome: merged work, active proposals, 
 | [**Freelancer Escrow DApp**](https://github.com/biswal-prem-5677/freelancer-escrow-dapp) | [#4: enforce server-only Pinata credentials](https://github.com/biswal-prem-5677/freelancer-escrow-dapp/pull/4) | Open draft — security hardening |
 | [**Freelancer Escrow DApp**](https://github.com/biswal-prem-5677/freelancer-escrow-dapp) | [#5: harden IPFS upload validation and provider handling](https://github.com/biswal-prem-5677/freelancer-escrow-dapp/pull/5) | Open draft — security hardening |
 
+</details>
+
+<details>
+<summary><strong>Merged contributions — itemized historical audit (29)</strong></summary>
+
 ### Merged contributions — 29 verified
 
 **Agentest — 13 merged**
@@ -135,6 +138,11 @@ The contribution record is organized by outcome: merged work, active proposals, 
 - [SentinelAI #1 — add MIT open-source license](https://github.com/subhranshuparh/SentinelAI/pull/1)
 - [Coding-Journey #1 — AI-first learning architecture restructure](https://github.com/biswal-prem-5677/Coding-Journey/pull/1)
 
+</details>
+
+<details>
+<summary><strong>Closed without merging — itemized historical audit</strong></summary>
+
 ### Closed without merging — excluded from merged totals
 - [DeepEval #4370](https://github.com/confident-ai/deepeval/pull/4370) — closed as duplicate.
 - [DeepEval #4254](https://github.com/confident-ai/deepeval/pull/4254) — closed as duplicate.
@@ -150,9 +158,13 @@ The contribution record is organized by outcome: merged work, active proposals, 
 - [LangChain #42601](https://github.com/langchain-ai/langchain/pull/42601)
 - [TokenScope #98](https://github.com/bdaly3412/tokenscope/pull/98)
 
+</details>
+
 <sub>Ownership is checked against the PR author field. Other contributors' merged work is not counted. Own-repository open work is included in the open portfolio but distinguished by project. See the detailed [contribution ledger](https://github.com/biswal-prem-5677/github-achievement-lab/blob/main/CONTRIBUTION_STATUS.md) for audit details. [Search my merged PRs on GitHub](https://github.com/search?q=author%3Abiswal-prem-5677+is%3Apr+is%3Amerged&type=pullrequests).</sub>
 <br/>
 
-
-</details>
 <br/>
+<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/h-07.svg" width="100%" alt="Contact"/>
+<a href="https://github.com/biswal-prem-5677"><img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/cta.svg" width="100%" alt="Let's talk"/></a>
+<br/>
+<img src="https://raw.githubusercontent.com/biswal-prem-5677/biswal-prem-5677/main/assets/footer.svg" width="100%" alt=""/>
